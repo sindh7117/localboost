@@ -1,0 +1,39 @@
+/* Page load animation */
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+/* Fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide up animation */
+.slide-up {
+    animation: slideUp 1s ease forwards;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Button hover animation */
+button, a.button {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+button:hover, a.button:hover {
+    transform: scale(1.05);
+}
