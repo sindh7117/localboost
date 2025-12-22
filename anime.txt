@@ -1,0 +1,5 @@
+<div class="contact-box slide-up">
+    <h2>Reach Us</h2>
+    📞 <a href="tel:+917200446098">+91 7200446098</a>
+    📧 <a href="mailto:localboost25@gmail.com">localboost25@gmail.com</a>
+</div>
